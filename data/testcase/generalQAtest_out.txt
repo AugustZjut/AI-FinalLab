@@ -1,0 +1,142 @@
+<query_movie_score> -> [霸:B-Movie] [王:I-Movie] [别:I-Movie] [姬:I-Movie] 多 少 分
+
+<query_movie_score> -> 给 让 [子:B-Movie] [弹:I-Movie] [飞:I-Movie] 打 个 分
+
+<query_movie_score> -> [肖:B-Movie] [申:I-Movie] [克:I-Movie] [的:I-Movie] [救:I-Movie] [赎:I-Movie] 算 不 算 烂 片
+
+<query_movie_score> -> [2001:B-Movie] [太:I-Movie] [空:I-Movie] [漫:I-Movie] [游:I-Movie] 的 评 分
+
+<query_movie_score> -> [星:B-Movie] [际:I-Movie] [穿:I-Movie] [越:I-Movie] 在 豆 瓣 上 多 少 分
+
+<query_movie_summary> -> [星:B-Movie] [际:I-Movie] [穿:I-Movie] [越:I-Movie] 讲 了 什 么
+
+<query_movie_summary> -> 介 绍 一 下 [大:B-Movie] [话:I-Movie] [西:I-Movie] [游:I-Movie]
+
+<query_movie_summary> -> [V:B-Movie] [字:I-Movie] [仇:I-Movie] [杀:I-Movie] [队:I-Movie] 讲 了 个 啥
+
+<query_movie_summary> -> [疯:B-Movie] [狂:I-Movie] [的:I-Movie] [石:I-Movie] [头:I-Movie] 主 要 内 容
+
+<query_movie_summary> -> 剧 透 一 下 [阿:B-Movie] [凡:I-Movie] [达:I-Movie]
+
+<query_movie_genre> -> [疯:B-Movie] [狂:I-Movie] [的:I-Movie] [石:I-Movie] [头:I-Movie] 是 什 么 类 型 的
+
+<query_movie_genre> -> [釜:B-Movie] [山:I-Movie] [行:I-Movie] 是 恐 怖 片 吗
+
+<query_movie_genre> -> [流:B-Movie] [浪:I-Movie] [地:I-Movie] [球:I-Movie] 是 不 是 [科:B-Genre] [幻:I-Genre] 片
+
+<query_movie_genre> -> [卧:B-Movie] [虎:I-Movie] [藏:I-Movie] [龙:I-Movie] 算 什 么 风 格 的 片 子
+
+<query_movie_genre> -> [哪:B-Movie] [吒:I-Movie] [之:I-Movie] [魔:I-Movie] [童:I-Movie] [降:I-Movie] [世:I-Movie] 属 于 什 么 题 材
+
+<query_movie_director> -> 谁 拍 的 [阿:B-Movie] [凡:I-Movie] [达:I-Movie]
+
+<query_movie_director> -> [泰:B-Movie] [坦:I-Movie] [尼:I-Movie] [克:I-Movie] [号:I-Movie] 的 导 演 是 谁
+
+<query_movie_director> -> [卧:B-Movie] [虎:I-Movie] [藏:I-Movie] [龙:I-Movie] 是 [李:B-Person] [安:I-Person] 拍 的 吗
+
+<query_movie_director> -> [让:B-Movie] [子:I-Movie] [弹:I-Movie] [飞:I-Movie] 是 [姜:B-Person] [文:I-Person] 导 演 的 吗
+
+<query_movie_director> -> 查 查 [教:B-Movie] [父:I-Movie] 的 导 演
+
+<query_movie_actors> -> 谁 演 了 [无:B-Movie] [间:I-Movie] [道:I-Movie]
+
+<query_movie_actors> -> [功:B-Movie] [夫:I-Movie] 里 的 演 员 都 有 谁
+
+<query_role_actor> -> [葛:B-Person] [优:I-Person] 在 [让:B-Movie] [子:I-Movie] [弹:I-Movie] [飞:I-Movie] 里 演 了 吗
+
+<query_movie_actors> -> [复:B-Movie] [仇:I-Movie] [者:I-Movie] [联:I-Movie] [盟:I-Movie] 的 主 演 是 谁
+
+<query_person_acted> -> [李:B-Person] [奥:I-Person] [纳:I-Person] [多:I-Person] 有 没 有 参 演 [泰:B-Movie] [坦:I-Movie] [尼:I-Movie] [克:I-Movie] [号:I-Movie]
+
+<query_person_directed> -> [姜:B-Person] [文:I-Person] 导 过 什 么
+
+<query_person_directed> -> [诺:B-Person] [兰:I-Person] 拍 过 哪 些 片 子
+
+<query_person_directed> -> 推 荐 几 部 [周:B-Person] [星:I-Person] [驰:I-Person] 导 演 的 [喜:B-Genre] 剧
+
+<query_person_directed> -> [张:B-Person] [艺:I-Person] [谋:I-Person] 最 出 名 的 [剧:B-Genre] [情:I-Genre] 片
+
+<query_person_directed> -> [王:B-Person] [家:I-Person] [卫:I-Person] 执 导 过 哪 些
+
+<query_person_acted> -> [周:B-Person] [星:I-Person] [驰:I-Person] 演 过 什 么
+
+<query_person_acted> -> 我 想 看 [葛:B-Person] [优:I-Person] 演 的 戏
+
+<query_person_acted> -> [姜:B-Person] [文:I-Person] 演 过 什 么 [喜:B-Genre] 剧
+
+<query_person_directed> -> [成:B-Person] [龙:I-Person] 拍 过 [动:B-Genre] [作:I-Genre] 片 吗
+
+<query_person_acted> -> [莱:B-Person] [昂:I-Person] [纳:I-Person] [多:I-Person] [·:I-Person] [迪:I-Person] [卡:I-Person] [普:I-Person] [里:I-Person] [奥:I-Person] 演 过 啥
+
+<query_role_actor> -> 谁 演 的 [至:B-Role] [尊:I-Role] [宝:I-Role]
+
+<query_movie_actors> -> [哈:B-Movie] [利:I-Movie] [·:I-Movie] [波:I-Movie] [特:I-Movie] 是 谁 演 的
+
+<query_role_actor> -> [让:B-Movie] [子:I-Movie] [弹:I-Movie] [飞:I-Movie] 里 的 [张:B-Role] [麻:I-Role] [子:I-Role] 是 谁 演 的
+
+<query_role_actor> -> [霸:B-Movie] [王:I-Movie] [别:I-Movie] [姬:I-Movie] 里 的 [程:B-Role] [蝶:I-Role] [衣:I-Role] 是 [张:B-Person] [国:I-Person] [荣:I-Person] 演 的 吗
+
+<query_movie_actors> -> 谁 演 了 [少:B-Movie] [年:I-Movie] [派:I-Movie]
+
+<query_role_actor> -> [钢:B-Role] [铁:I-Role] [侠:I-Role] 的 扮 演 者 是 谁
+
+<query_recommendation> -> 推 荐 几 部 [喜:B-Genre] [剧:I-Genre]
+
+<query_recommendation> -> 找 一 部 [科:B-Genre] [幻:I-Genre] 片 看 看
+
+<query_recommendation> -> 有 没 有 高 分 的 [恐:B-Genre] [怖:I-Genre] 片
+
+<query_recommendation> -> 最 近 有 什 么 好 看 的 [动:B-Genre] [作:I-Genre] 电 影
+
+<query_recommendation> -> 来 点 [烧:B-Genre] 脑 的 [悬:B-Genre] [疑:I-Genre] 片
+
+<query_recommendation> -> 我 想 看 高 分 的 [剧:B-Genre] [情:I-Genre] 片
+
+<query_movie_score> -> 分 数 怎 么 说 ， [让:B-Movie] [子:I-Movie] [弹:I-Movie] [飞:I-Movie] 这 片 子 ？
+
+<query_movie_score> -> [肖:B-Movie] [申:I-Movie] [克:I-Movie] [的:I-Movie] [救:I-Movie] [赎:I-Movie] ， 大 家 给 的 分 高 不 ？
+
+<query_movie_score> -> 我 就 想 知 道 [霸:B-Movie] [王:I-Movie] [别:I-Movie] [姬:I-Movie] 到 [底:I-Movie] 值 不 值 得 看 ， 给 个 分 。
+
+<query_movie_actors> -> [喜:B-Genre] [剧:I-Genre] 片 里 面 ， 有 没 有 评 分 [炸:I-Movie] [裂:I-Movie] 的 ？
+
+<query_movie_actors> -> [星:B-Movie] [际:I-Movie] [穿:I-Movie] [越:I-Movie] [背:I-Movie] [后:I-Movie] 的 大 佬 是 谁 ？
+
+<query_movie_director> -> [阿:B-Movie] [凡:I-Movie] [达:I-Movie] 是 出 自 哪 位 大 师 之 手 ？
+
+<query_movie_actors> -> [无:B-Movie] [间:I-Movie] [道:I-Movie] 里 那 一 堆 [影:B-Role] [帝:I-Role] 都 是 谁 ？
+
+<query_movie_genre> -> [泰:B-Movie] [坦:I-Movie] [尼:I-Movie] [克:I-Movie] [号:I-Movie] 应 该 归 到 哪 一 类 ？
+
+<query_person_directed> -> [姜:B-Person] [文:I-Person] 掌 勺 的 片 子 有 哪 些 ？
+
+<query_person_acted> -> [葛:B-Person] [优:I-Person] 除 了 演 [喜:B-Genre] [剧:I-Genre] ， 还 演 过 啥 ？
+
+<query_role_actor> -> [张:B-Role] [麻:I-Role] [子:I-Role] 那 个 人 物 ， 是 不 是 [姜:B-Person] [文:I-Person] 自 己 演 的 ？
+
+<query_role_actor> -> [周:B-Person] [星:I-Person] [驰:I-Person] 演 的 那 个 [至:B-Role] [尊:I-Role] [宝:I-Role] ， 是 在 哪 部 电 影 里 ？
+
+<query_recommendation> -> 我 想 找 [点:B-Movie] [成:I-Movie] [龙:I-Movie] [打:I-Movie] [架:I-Movie] 的 片 子 看 。
+
+<query_movie_score> -> [流:B-Movie] [浪:I-Movie] [地:I-Movie] [球:I-Movie] 评 分
+
+<query_movie_summary> -> [大:B-Movie] [话:I-Movie] [西:I-Movie] [游:I-Movie] 剧 情
+
+<query_movie_actors> -> [复:B-Movie] [仇:I-Movie] [者:I-Movie] [联:I-Movie] [盟:I-Movie] 卡 司
+
+<query_person_directed> -> [诺:B-Person] [兰:I-Person] 作 品
+
+<query_recommendation> -> [恐:B-Genre] [怖:I-Genre] 片 高 分
+
+<query_recommendation> -> 哎 ， 最 近 [心:I-Movie] [情:I-Movie] [不:I-Movie] [好:I-Movie] ， 推 荐 几 部 [喜:B-Genre] [剧:I-Genre] 让 我 开 [心:I-Movie] 一 下 。
+
+<query_movie_score> -> 听 说 [上:B-Movie] [海:I-Movie] [堡:I-Movie] [垒:I-Movie] 被 骂 惨 了 ， [它:I-Movie] 到 底 几 分 啊 ？
+
+<query_recommendation> -> [我:B-Movie] [女:I-Movie] [朋:I-Movie] [友:I-Movie] 想 看 [爱:B-Genre] [情:I-Genre] 片 ， 有 没 有 那 种 特 别 [感:B-Genre] [人:I-Genre] 的 ？
+
+<query_movie_director> -> 昨 晚 看 了 [教:B-Movie] [父:I-Movie] [，:I-Movie] [太:I-Movie] [牛:I-Movie] [了:I-Movie] ， [它:I-Movie] 的 导 演 是 谁 来 着 ？
+
+<query_movie_director> -> [姜:B-Person] [文:I-Person] [和:I-Person] [张:I-Person] [艺:I-Person] [谋:I-Person] ， 谁 拍 了 [让:B-Movie] [子:I-Movie] [弹:I-Movie] [飞:I-Movie] ？
+
+<query_movie_genre> -> [流:B-Movie] [浪:I-Movie] [地:I-Movie] [球:I-Movie] 是 [科:B-Genre] [幻:I-Genre] 还 是 [魔:B-Genre] [幻:I-Genre] ？
+
