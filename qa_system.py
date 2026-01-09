@@ -311,15 +311,31 @@ class KnowledgeGraphService:
             full_match += " MATCH (target_p:Person)-[:ACTED_IN]->(m)"
             return_stmt = "RETURN target_p.name"
         
-        elif intent == 'query_role_actor':
-            # 特殊意图：查角色是谁演的
-            # 需要重写 MATCH，因为上面的通用 MATCH 可能不够精确
-            # 比如：MATCH (p:Person)-[r:ACTED_IN]->(m) WHERE r.role = $role_name
+        elif intent == 'query_actor_by_role':
+            # 必须包含 Role 信息，Movie 是可选的辅助
             if 'Role' in slots:
-                return f"MATCH (p:Person)-[r:ACTED_IN]->(m) WHERE r.role = $role_name RETURN p.name, m.title", {'role_name': slots['Role']}
-            elif 'Movie' in slots and 'Person' in slots:
-                 # 查某人在某电影里演谁
-                 return f"MATCH (p:Person)-[r:ACTED_IN]->(m) WHERE p.name=$pname AND m.title CONTAINS $mtitle RETURN r.role", {'pname': slots['Person'], 'mtitle': slots['Movie']}
+                # 如果有电影名，加限定条件；如果没电影名，直接全库搜
+                base_cql = "MATCH (p:Person)-[r:ACTED_IN]->(m) WHERE r.role = $role_name"
+                params = {'role_name': slots['Role']}
+                
+                if 'Movie' in slots:
+                    base_cql += " AND m.title CONTAINS $movie_title"
+                    params['movie_title'] = slots['Movie']
+                    
+                return base_cql + " RETURN p.name, m.title", params
+
+        elif intent == 'query_role_by_actor':
+            # 必须包含 Person 和 Movie (通常查角色都需要指定电影)
+            if 'Person' in slots and 'Movie' in slots:
+                return (f"MATCH (p:Person)-[r:ACTED_IN]->(m) "
+                        f"WHERE p.name = $person_name AND m.title CONTAINS $movie_title "
+                        f"RETURN r.role"), {'person_name': slots['Person'], 'movie_title': slots['Movie']}
+            
+            # 如果只提供了 Person 没提供 Movie (比如“葛优演过什么角色？”)，可以返回列表
+            elif 'Person' in slots:
+                return (f"MATCH (p:Person)-[r:ACTED_IN]->(m) "
+                        f"WHERE p.name = $person_name "
+                        f"RETURN m.title, r.role"), {'person_name': slots['Person']}
 
         elif intent == 'query_recommendation':
             # 修改 rating 为 score

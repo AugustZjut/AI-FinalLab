@@ -39,9 +39,17 @@ def load_tokenizer(args):
 
 
 def init_logger():
-    logging.basicConfig(format='%(asctime)s - %(levelname)s - %(name)s -   %(message)s',
-                        datefmt='%m/%d/%Y %H:%M:%S',
-                        level=logging.INFO)
+    logging.basicConfig(
+        format='%(asctime)s - %(levelname)s - %(name)s -   %(message)s',
+        datefmt='%m/%d/%Y %H:%M:%S',
+        level=logging.INFO,
+        handlers=[
+            # 输出到文件 (文件名可自定义，如 training.log)
+            logging.FileHandler("training.log", mode='w', encoding='utf-8'),
+            # 输出到控制台 (保持原有行为)
+            logging.StreamHandler()
+        ]
+    )
 
 
 def set_seed(args):

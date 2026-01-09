@@ -36,6 +36,8 @@ class Trainer(object):
         self.device = "cuda" if torch.cuda.is_available() and not args.no_cuda else "cpu"
         self.model.to(self.device)
 
+        logger.info(f"Training using device: {self.device}")
+
     def train(self):
         train_sampler = RandomSampler(self.train_dataset)
         train_dataloader = DataLoader(self.train_dataset, sampler=train_sampler, batch_size=self.args.train_batch_size)
@@ -101,11 +103,25 @@ class Trainer(object):
                     self.model.zero_grad()
                     global_step += 1
 
-                    if self.args.logging_steps > 0 and global_step % self.args.logging_steps == 0:
-                        self.evaluate("dev")
+                    # if self.args.logging_steps > 0 and global_step % self.args.logging_steps == 0:
+                    #     self.evaluate("dev")
 
-                    if self.args.save_steps > 0 and global_step % self.args.save_steps == 0:
-                        self.save_model()
+                    # if self.args.save_steps > 0 and global_step % self.args.save_steps == 0:
+                    #     self.save_model()
+
+                    if self.args.logging_steps > 0 and global_step % self.args.logging_steps == 0:
+                        results = self.evaluate("dev")
+                        
+                        # 获取当前的语义完整准确率
+                        current_acc = results.get("sementic_frame_acc", 0.0)
+                        
+                        # 如果是第一次评估，或者当前分数超过了历史最佳
+                        if not hasattr(self, 'best_acc'): self.best_acc = 0.0
+                        
+                        if current_acc > self.best_acc:
+                            self.best_acc = current_acc
+                            self.save_model() # 只有表现更好时才覆盖保存
+                            logger.info(f"New best model found! Acc: {self.best_acc:.4f}, Saved.")
 
                 if 0 < self.args.max_steps < global_step:
                     epoch_iterator.close()

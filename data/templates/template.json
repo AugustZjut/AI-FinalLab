@@ -12,7 +12,15 @@
             "告诉我{Movie}的分数",
             "{Movie}口碑怎么样",
             "评价一下{Movie}",
-            "{Movie}评分高吗"
+            "{Movie}评分高吗",
+            "大家对{Movie}评价如何",
+            "{Movie}得分高不高",
+            "帮我看看{Movie}的评级",
+            "{Movie}是高分电影吗",
+            "我想知道{Movie}的大众评分",
+            "{Movie}现在的分数是多少",
+            "有没有{Movie}的评分数据",
+            "说说{Movie}的观众评分"
         ],
         "corpus": ["movie.txt"]
     },
@@ -29,7 +37,17 @@
             "剧透一下{Movie}",
             "{Movie}的故事梗概",
             "{Movie}讲得什么鬼",
-            "简单说说{Movie}的内容"
+            "简单说说{Movie}的内容",
+            "能不能概括一下{Movie}的剧情",
+            "{Movie}这部电影主要演了什么",
+            "{Movie}到底讲了个什么故事",
+            "给个{Movie}的故事简介",
+            "{Movie}的情节大概是怎样的",
+            "我想了解{Movie}的剧情",
+            "{Movie}讲的是谁的故事",
+            "用一句话介绍{Movie}",
+            "{Movie}的核心剧情是什么",
+            "剧透{Movie}给我听听"
         ],
         "corpus": ["movie.txt"]
     },
@@ -45,10 +63,18 @@
             "{Movie}的标签是什么",
             "判断一下{Movie}的类型",
             "{Movie}是科幻片吗",
-			"{Movie}是不是{Genre}片",
+            "{Movie}是不是{Genre}片",
             "{Movie}算不算{Genre}",
             "{Movie}是{Genre}还是{Genre}",
-            "你觉得{Movie}应该归类为{Genre}吗"
+            "你觉得{Movie}应该归类为{Genre}吗",
+            "{Movie}这种电影属于哪一类",
+            "这部{Movie}是{Genre}吗",
+            "{Movie}是不是一种{Genre}",
+            "有没有人觉得{Movie}是{Genre}",
+            "{Movie}会被归类到{Genre}吗",
+            "确认一下{Movie}的电影类型",
+            "{Movie}是走{Genre}路线的吗",
+            "{Movie}主要是什么风格"
         ],
         "corpus": ["movie.txt","genre.txt"]
     },
@@ -63,10 +89,19 @@
             "谁导演了{Movie}",
             "{Movie}是哪个导演拍的",
             "查查{Movie}的导演",
-			"{Movie}是{Person}导演的吗",
+            "{Movie}是{Person}导演的吗",
             "{Movie}是不是{Person}拍的",
             "{Person}导演了{Movie}吗",
-            "{Person}是{Movie}的导演吗"
+            "{Person}是{Movie}的导演吗",
+            "请问{Movie}是由谁执导的",
+            "这部{Movie}的幕后导演是哪位",
+            "{Movie}是不是{Person}的作品",
+            "{Person}有没有执导{Movie}",
+            "谁是{Movie}的总导演",
+            "我想知道{Movie}是哪位大导拍的",
+            "{Movie}这部片子是{Person}导演的吗",
+            "确认一下{Movie}的导演名字",
+            "{Person}是拍{Movie}的那个人吗"
         ],
         "corpus": ["movie.txt","person.txt"]
     },
@@ -81,7 +116,17 @@
             "{Movie}是哪位明星演的",
             "{Movie}里那个男主角是谁",
             "{Movie}有哪些明星出演",
-            "列出{Movie}的所有演员"
+            "列出{Movie}的所有演员",
+            "告诉我{Movie}的主演名单",
+            "{Movie}里面都有哪些大牌",
+            "谁参演了{Movie}",
+            "{Movie}的主要演员介绍一下",
+            "查查{Movie}的演员阵容",
+            "{Movie}里那是谁演的",
+            "有没有{Movie}的演员列表",
+            "{Movie}是由谁领衔主演的",
+            "我想知道{Movie}都有谁演",
+            "{Movie}这部戏的演员表"
         ],
         "corpus": ["movie.txt"]
     },
@@ -97,11 +142,19 @@
             "{Person}掌镜的电影有哪些",
             "哪些电影是{Person}拍的",
             "{Person}最近指导拍摄了什么",
-			"{Person}导演过{Genre}片吗",
+            "{Person}导演过{Genre}片吗",
             "{Person}拍过什么{Genre}电影",
             "推荐几部{Person}导演的{Genre}片",
             "{Person}最出名的{Genre}作品",
-            "找找{Person}拍的{Genre}片"
+            "找找{Person}拍的{Genre}片",
+            "帮我查{Person}导演的所有电影",
+            "{Person}作为导演有哪些好片",
+            "我想看{Person}执导的{Genre}",
+            "{Person}是不是拍过{Genre}",
+            "有没有{Person}导演的{Genre}推荐",
+            "搜一下{Person}导演的作品集",
+            "{Person}以前导过什么{Genre}吗",
+            "{Person}有拍过{Genre}类型的片子吗"
         ],
         "corpus": ["person.txt", "genre.txt"]
     },
@@ -121,11 +174,18 @@
             "{Person}有没有演过{Genre}片",
             "推荐{Person}主演的{Genre}电影",
             "{Person}演的{Genre}片有哪些",
-            "我想看{Person}演的{Genre}片"
+            "我想看{Person}演的{Genre}片",
+            "{Person}在哪些电影里出现过",
+            "帮我找找{Person}演过的{Genre}",
+            "{Person}最近演了什么{Genre}",
+            "搜搜{Person}参演的电影",
+            "列举一下{Person}演过的所有角色",
+            "{Person}是不是演{Genre}出名的",
+            "有没有{Person}主演的{Genre}推荐给我"
         ],
         "corpus": ["person.txt", "genre.txt"] 
     },
-    "query_role_actor": {
+    "query_actor_by_role": {
         "template": [
             "谁演的{Role}",
             "饰演{Role}的演员是谁",
@@ -136,12 +196,50 @@
             "谁在{Movie}里演了{Role}",
             "{Movie}中{Role}的演员",
             "把演{Role}的那个演员找出来",
-			"查一下{Movie}里面{Role}的演员",
-            "{Person}在{Movie}里演的是{Role}吗",
-            "{Movie}里的{Role}是不是{Person}演的",
-            "{Person}是{Role}的扮演者吗"
+            "查一下{Movie}里面{Role}的演员",
+            "{Role}在{Movie}里是谁演的",
+            "谁是{Movie}中{Role}的饰演者",
+            "{Role}是由哪位演员塑造的",
+            "{Movie}那个叫{Role}的人是谁演的",
+            "出演{Role}的艺人是谁",
+            "{Role}在{Movie}中由谁饰演",
+            "{Role}在{Movie}里的扮演者是谁",
+            "{Role}是哪个明星演的",
+            "帮我查查{Role}的演员",
+            "谁负责演{Role}这个角色",
+            "{Role}由谁出演",
+            "我想知道{Role}背后的演员",
+            "{Movie}中{Role}的选角是谁",
+            "是哪位大咖演的{Role}",
+            "{Role}在{Movie}这部戏里是由哪位演员演的",
+            "{Role}在{Movie}中是哪个明星"
         ],
-        "corpus": ["role.txt", "movie.txt", "person.txt"]
+        "corpus": ["role.txt", "movie.txt"]
+    },
+
+    "query_role_by_actor": {
+        "template": [
+            "{Person}在{Movie}里演的是谁",
+            "{Person}在{Movie}里饰演的角色叫什么",
+            "{Person}在{Movie}里的角色",
+            "{Movie}中{Person}演的谁",
+            "告诉我{Person}在{Movie}里的角色",
+            "{Movie}的{Person}是演什么的",
+            "{Person}在{Movie}中扮演了什么角色",
+            "查查{Person}在{Movie}里的戏份",
+            "{Movie}里{Person}演的那个角色叫什么",
+            "{Person}参演{Movie}时的角色",
+            "{Person}在{Movie}里的身份是什么",
+            "请问{Person}在{Movie}中饰演了哪个角色",
+            "{Movie}这部戏里{Person}演的是哪一个",
+            "{Person}在{Movie}里是演主角还是配角，叫什么",
+            "那个{Person}在{Movie}里演的是啥",
+            "{Movie}中由{Person}塑造的角色",
+            "能不能告诉我{Person}在{Movie}里的角色名",
+            "{Person}在{Movie}里出场的角色叫啥",
+            "{Movie}里的{Person}是什么角色"
+        ],
+        "corpus": ["movie.txt", "person.txt"]
     },
     "query_recommendation": {
         "template": [
@@ -156,8 +254,18 @@
             "适合周末看的{Genre}",
             "帮我找找{Genre}类型的电影",
             "评分高的{Genre}有哪些",
-			"除了{Genre}还有什么推荐",
-            "最新的{Genre}推荐"
+            "除了{Genre}还有什么推荐",
+            "最新的{Genre}推荐",
+            "有什么好的{Genre}可以推荐吗",
+            "求推荐几部经典的{Genre}",
+            "帮我列出几部{Genre}类型的佳作",
+            "我想找点{Genre}看",
+            "有没有类似{Genre}的电影推荐",
+            "最好看的{Genre}是哪几部",
+            "给我来几部{Genre}",
+            "周末想看{Genre}，有建议吗",
+            "高分{Genre}榜单",
+            "大家都在看什么{Genre}"
         ],
         "corpus": ["genre.txt"]
     }
